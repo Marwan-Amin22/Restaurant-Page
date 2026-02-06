@@ -1,26 +1,35 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
 
-*{
+
+
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-body{
-    background-color: darkslateblue;
+body {
+    background-color: white;
     width: 100%;
     min-height: 100dvh;
-    font-family: "Roboto",sans-serif;
+    font-family: "Roboto", sans-serif;
+    display: flex;
+    flex-direction: column;
+    background-image: url("./assets/restaurant.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
 }
 
-ul{
+ul {
     list-style: none;
 }
 
-button{
+button {
     background-color: inherit;
     height: fit-content;
+    width: fit-content;
     padding: 0.3rem 0.7rem;
     cursor: pointer;
     border: none;
@@ -28,31 +37,170 @@ button{
 }
 
 
-
-header nav{
+header nav {
     display: grid;
     grid-template-columns: 1fr;
     grid-template-rows: 1fr 1fr;
     color: white;
-    background-color: black;
+    background-color: rgba(0, 0, 0, 0.8);
     place-items: center;
     row-gap: 1rem;
     padding: 1rem;
 }
 
-header>nav>ul{
+header>nav>ul {
     display: flex;
     gap: 2rem;
 }
 
-.nav-button{
+.nav-button {
     transition: transform 0.4s ease;
 }
 
-.nav-button:hover{
-    transform: translate(0px,-6px);
+.nav-button:hover {
+    transform: translate(0px, -6px);
 }
 
-.selected-button{
+.selected-button {
     border-bottom: 1px solid white;
+}
+
+#content {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+#content>div {
+    padding: 2rem 10%;
+}
+
+#home-page,
+#contact-page {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    color: white;
+}
+
+#home-page>div,
+#contact-page>div {
+    min-height: 350px;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    border-radius: 10px;
+    padding: 2rem 4rem;
+    display: grid;
+    gap: 1rem;
+    place-items: center;
+    text-align: center;
+}
+
+#home-page>div>h1 {
+    font-size: 3rem;
+}
+
+#home-page>div>h3 {
+    max-width: 75%;
+}
+
+#home-page button {
+    border: 1px solid white;
+    border-radius: 14px;
+    background-color: inherit;
+    transition: transform 0.2s ease;
+}
+
+#home-page button:hover {
+    transform: scale(1.05);
+}
+
+#home-page button:active {
+    transform: scale(1);
+}
+
+#contact-page>div {
+    display: grid;
+    grid:
+        "phone opening" 1fr "address opening" 1fr / 1fr 1fr;
+}
+
+#contact-page>div>div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+#contact-page svg {
+    width: 24px;
+    height: 24px;
+    display: inline;
+    fill: white;
+}
+
+
+#menu-page {
+    flex-grow: 1;
+}
+
+#menu-page ul {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 4rem;
+}
+
+#menu-page li {
+    background-color: rgba(0, 0, 0, 0.9);
+    color: white;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid white;
+    cursor: pointer;
+}
+
+#menu-page li:hover {
+    scale: 1.02;
+}
+
+#menu-page li img {
+    width: 100%;
+    height: 50%;
+    object-fit: cover;
+    object-position: center;
+    border-bottom: 1px solid white;
+}
+
+#menu-page li .card-body {
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex-grow: 1;
+}
+
+#menu-page li .title {
+    display: flex;
+    justify-content: space-between;
+}
+
+#menu-page .order-item{
+    align-self: end;
+}
+
+#menu-page .order-item:hover{
+    text-decoration: underline;
+}
+
+#menu-page .order-item:active{
+    scale: 0.95;
+}
+
+body::-webkit-scrollbar{
+    display: none;
 }

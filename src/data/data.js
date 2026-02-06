@@ -9,7 +9,7 @@ import Grilled_Salmon from "../assets/Grilled-Salmon.jpg";
 import French_Fries from "../assets/French-Fries.jpg";
 import Buffalo_Wings from "../assets/Buffalo-Wings.jpg";
 
-export const menuItems = [
+const menuItems = [
     {
         name: "Gourmet Cheeseburger",
         category: "Burgers",
@@ -71,3 +71,6 @@ export const menuItems = [
         picture: Buffalo_Wings
     }
 ];
+
+
+export default menuItems ;
