@@ -1,4 +1,6 @@
 
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
 *{
     margin: 0;
     padding: 0;
@@ -6,5 +8,51 @@
 }
 
 body{
-    background-color: red;
+    background-color: darkslateblue;
+    width: 100%;
+    min-height: 100dvh;
+    font-family: "Roboto",sans-serif;
+}
+
+ul{
+    list-style: none;
+}
+
+button{
+    background-color: inherit;
+    height: fit-content;
+    padding: 0.3rem 0.7rem;
+    cursor: pointer;
+    border: none;
+    color: inherit;
+}
+
+
+
+header nav{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 1fr;
+    color: white;
+    background-color: black;
+    place-items: center;
+    row-gap: 1rem;
+    padding: 1rem;
+}
+
+header>nav>ul{
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-button{
+    transition: transform 0.4s ease;
+}
+
+.nav-button:hover{
+    transform: translate(0px,-6px);
+}
+
+.selected-button{
+    border-bottom: 1px solid white;
 }
